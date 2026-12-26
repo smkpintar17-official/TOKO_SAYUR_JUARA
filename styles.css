@@ -281,3 +281,21 @@
   border:1px solid #d5c4c8 !important;
   box-shadow:0 2px 7px #0007 !important;
 }
+
+
+/* ===== Latest request: pure white SMK PINTAR registration headline ===== */
+.school-copy strong,
+.school-copy strong em{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-weight:900 !important;
+  font-style:normal !important;
+  color:#ffffff !important;
+  background:none !important;
+  background-image:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  -webkit-text-fill-color:#ffffff !important;
+  -webkit-text-stroke:0 !important;
+  text-shadow:0 2px 3px #26060d99 !important;
+  filter:none !important;
+}
