@@ -299,3 +299,112 @@
   text-shadow:0 2px 3px #26060d99 !important;
   filter:none !important;
 }
+
+
+/* ===== Header/footer mascot visibility fix for Cloudflare Pages ===== */
+.school-strip{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  background:linear-gradient(105deg,#27050d 0%,#650d20 24%,#a3132d 50%,#650d20 76%,#21040a 100%) !important;
+}
+.school-mascot{
+  display:block !important;
+  position:absolute !important;
+  z-index:3 !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  width:clamp(76px,8vw,112px) !important;
+  height:clamp(88px,9vw,122px) !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  filter:drop-shadow(0 3px 5px rgba(0,0,0,.45)) !important;
+  mix-blend-mode:normal !important;
+  bottom:0 !important;
+}
+.school-mascot.left{left:clamp(8px,2.8vw,42px) !important;right:auto !important;transform:none !important}
+.school-mascot.right{right:clamp(8px,2.8vw,42px) !important;left:auto !important;transform:none !important}
+.school-copy{position:relative;z-index:4}
+@media(max-width:640px){
+ .school-mascot{width:54px !important;height:70px !important}
+ .school-mascot.left{left:3px !important}
+ .school-mascot.right{right:3px !important}
+ .school-copy{padding-left:58px !important;padding-right:58px !important}
+ .school-copy strong{font-size:clamp(13px,3.5vw,19px) !important}
+}
+
+
+/* ===== Final refinement: keep SMK mascots clear of header/footer text ===== */
+.school-strip,
+.school-strip.footer-school{
+  min-height:104px !important;
+  padding:10px clamp(92px,10vw,138px) 11px !important;
+}
+.school-copy{
+  width:100% !important;
+  max-width:1000px !important;
+  min-width:0 !important;
+  padding:0 8px !important;
+  gap:3px !important;
+}
+.school-copy strong{
+  display:block !important;
+  max-width:100% !important;
+  text-align:center !important;
+  font-size:clamp(15px,1.75vw,22px) !important;
+  line-height:1.16 !important;
+  overflow-wrap:normal !important;
+}
+.school-mascot{
+  width:clamp(58px,6vw,78px) !important;
+  height:clamp(70px,7vw,92px) !important;
+  bottom:0 !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+}
+.school-mascot.left{left:clamp(7px,1.8vw,25px) !important}
+.school-mascot.right{right:clamp(7px,1.8vw,25px) !important}
+
+@media(max-width:760px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:112px !important;
+    padding:9px 52px 10px !important;
+  }
+  .school-copy{padding:0 2px !important}
+  .school-copy strong{
+    font-size:clamp(12px,3.2vw,17px) !important;
+    line-height:1.16 !important;
+  }
+  .school-mascot{
+    width:44px !important;
+    height:59px !important;
+  }
+  .school-mascot.left{left:2px !important}
+  .school-mascot.right{right:2px !important}
+  .school-phones{gap:3px !important;justify-content:center !important}
+  .school-phones a{
+    font-size:7px !important;
+    padding:4px 5px !important;
+    white-space:nowrap !important;
+  }
+}
+@media(max-width:420px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:116px !important;
+    padding-left:43px !important;
+    padding-right:43px !important;
+  }
+  .school-mascot{
+    width:36px !important;
+    height:49px !important;
+  }
+  .school-copy strong{font-size:11px !important}
+  .school-kicker{font-size:6px !important}
+  .school-copy>span:not(.school-kicker){font-size:8px !important}
+  .school-phones a{font-size:6px !important;padding:3px 4px !important}
+}
