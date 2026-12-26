@@ -1,0 +1,438 @@
+:root{--red:#c91420;--green:#286a24;--gold:#d99b24;--ink:#242821;--cream:#fffdf7;--shadow:0 18px 55px #26371c1c}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Nunito,Arial,sans-serif}a{color:inherit;text-decoration:none}.announcement{background:#1d581e;color:#fff;padding:8px 5vw;display:flex;justify-content:space-between;font-size:12px;font-weight:800}.announcement a{color:#f8df9e}.site-header{height:82px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:8px 5vw;gap:20px;position:sticky;top:0;z-index:20;box-shadow:0 4px 20px #1c29100d}.brand{display:flex;align-items:center;gap:9px}.brand img{width:60px;height:60px;object-fit:contain}.brand span{display:flex;flex-direction:column}.brand b{font:800 17px 'Playfair Display',serif;color:var(--green)}.brand small{font-size:10px;color:#a66c12;font-weight:900;letter-spacing:.1em}.main-nav{display:flex;gap:23px;font-size:13px;font-weight:800}.main-nav a:hover{color:var(--red)}.header-cta{background:var(--red);color:white;border-radius:99px;padding:12px 18px;font-size:12px;font-weight:900}.menu-toggle{display:none}.school-strip{min-height:145px;background:linear-gradient(110deg,#a90e19,#e11f2b 48%,#b90f1b);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;padding:18px 175px;text-align:center;overflow:hidden;border-bottom:5px solid #f2c45e}.school-copy{display:flex;flex-direction:column;align-items:center;position:relative;z-index:2;gap:4px}.school-kicker{font-size:9px;font-weight:900;letter-spacing:.2em;color:#ffe4a4}.school-copy strong{font:800 clamp(18px,2.2vw,27px)/1.2 'Playfair Display',serif}.school-copy em{font-style:normal;color:#ffe08a}.school-copy>span:not(.school-kicker){font-size:11px;font-weight:800}.school-phones{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;font-size:9px;font-weight:900;margin-top:4px}.school-phones a{background:#fff;color:#a90e19;border-radius:99px;padding:6px 9px}.school-mascot{position:absolute;width:128px;height:128px;object-fit:contain;bottom:0;filter:drop-shadow(0 5px 7px #60081155)}.school-mascot.left{left:3vw}.school-mascot.right{right:3vw}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:72px 8vw;min-height:550px;background:radial-gradient(ellipse at 88% 15%,#e7f0d8,transparent 38%),linear-gradient(120deg,#fffdf7,#f8f6eb)}.eyebrow,label{font-size:10px;font-weight:1000;letter-spacing:.17em;color:var(--green)}.eyebrow{background:#e9f3e3;border-radius:99px;padding:9px 13px}.hero h1{font:800 clamp(44px,5.7vw,76px)/1.04 'Playfair Display',serif;letter-spacing:-.04em;margin:22px 0 17px;color:#263321}.hero h1 em,.about h2 em,.section-heading h2 em{font-style:normal;color:var(--green)}.lead{font-size:16px;line-height:1.8;color:#697064;max-width:490px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 22px}.btn{display:inline-flex;align-items:center;gap:12px;border-radius:99px;padding:14px 20px;font-size:12px;font-weight:1000}.primary{background:var(--red);color:#fff;box-shadow:0 9px 22px #c9142033}.ghost{border:1px solid #d9dfd1;color:var(--green);background:#fff}.points{font-size:11px;color:#6c7664;font-weight:900}.hero-visual{position:relative;max-width:590px;margin-left:auto;width:100%}.hero-visual>img{width:100%;height:390px;object-fit:cover;border-radius:48% 48% 25px 25px;border:9px solid white;box-shadow:var(--shadow)}.stamp{position:absolute;left:-25px;top:24px;width:105px;height:105px;background:#fff;border:2px dashed #b9cf9e;border-radius:50%;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--green);font-size:22px}.stamp b{font:800 18px 'Playfair Display',serif}.stamp small{font-size:9px}.photo-caption{position:absolute;right:-10px;bottom:20px;background:white;padding:14px 18px;border-radius:13px;box-shadow:var(--shadow);font-size:12px;font-weight:900;color:var(--green)}.photo-caption small{font-size:10px;color:#858b7f;font-weight:500}.trust{margin:0 auto;max-width:1120px;background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:22px 26px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.trust>div{display:flex;align-items:center;gap:10px;border-right:1px solid #eee;padding:5px;font-size:22px}.trust>div:last-child{border:0}.trust span{display:flex;flex-direction:column}.trust b{font-size:12px}.trust small{font-size:10px;color:#899083}.section{padding:95px 8vw}.about{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.about>img{width:100%;height:390px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}.about h2,.section-heading h2{font:800 clamp(34px,4vw,49px)/1.13 'Playfair Display',serif;margin:15px 0}.about p{font-size:14px;line-height:1.9;color:#72786e}.link{display:inline-block;color:var(--red);font-size:12px;font-weight:1000;margin-top:12px}.products{background:#f5f6ed;padding-top:80px;padding-bottom:90px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:32px}.section-heading>p{max-width:350px;font-size:13px;line-height:1.8;color:#7a8174}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:15px}.product-grid article{position:relative;overflow:hidden;border-radius:16px;background:#dfe7d4}.product-grid article.large{grid-column:span 2;grid-row:span 2}.product-grid img{width:100%;height:100%;object-fit:cover;transition:.4s}.product-grid article:hover img{transform:scale(1.05)}.product-grid article:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#101a0de8)}.product-grid b{position:absolute;bottom:17px;left:17px;color:#fff;z-index:1;font:700 19px 'Playfair Display',serif}.note{text-align:center;margin-top:20px;font-size:11px;color:#7c8376}.contact-band{margin:0 8vw;padding:32px 40px;background:linear-gradient(110deg,#1c5c24,#347a2c);border-radius:22px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact-band small{font-size:9px;letter-spacing:.16em;color:#d4e9a8;font-weight:1000}.contact-band h2{font:700 27px 'Playfair Display',serif;margin:5px 0}.contact-band p{font-size:12px;margin:0;color:#d9e6d2}.white{background:white;color:var(--green);padding:13px 22px;border-radius:99px;font-size:12px;font-weight:900}.branch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.branch-grid article{background:#fff;border:1px solid #e8ecdf;border-radius:18px;padding:27px;min-height:225px;box-shadow:0 8px 28px #1d2c1208}.branch-grid article:first-child{background:linear-gradient(145deg,#f1f7e9,#fff)}.branch-grid small{color:var(--red);font-size:9px;letter-spacing:.15em;font-weight:1000}.branch-grid h3{font:700 21px 'Playfair Display',serif;margin:10px 0}.branch-grid p{font-size:12px;line-height:1.7;color:#747c6e;min-height:42px}.footer-school{border-top:5px solid #f2c45e;border-bottom:0}footer{background:white;border-top:1px solid #f1e9e4}.footer-main{padding:50px 8vw;display:grid;grid-template-columns:1.3fr .7fr 1.2fr;gap:45px}.footer-brand img{width:70px;height:70px;object-fit:contain;float:left;margin-right:10px}.footer-brand b{display:block;padding-top:12px;font:800 17px 'Playfair Display',serif;color:var(--green)}.footer-brand small{color:#ad761b;font-size:10px;font-weight:900}.footer-brand p{clear:both;padding-top:12px;font-size:12px;color:#798073}.footer-main h3{font:700 17px 'Playfair Display',serif}.footer-main>div:not(.footer-brand){display:flex;flex-direction:column;align-items:flex-start;gap:9px}.footer-main a,.footer-main p{font-size:11px;color:#747b70;line-height:1.6;margin:0}.footer-bottom{background:#a90e19;color:#ffe8e4;padding:16px 8vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px}.footer-bottom b{color:#fff}.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#168c4b;color:#fff;border-radius:99px;padding:9px 16px 9px 11px;display:flex;align-items:center;gap:10px;box-shadow:0 9px 25px #0d5e3245;font-size:11px;font-weight:900}.wa-float>b{font-size:24px;background:#ffffff24;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}.wa-float span{display:flex;flex-direction:column}.wa-float small{font-size:9px;font-weight:500}.poster-modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}.poster-modal.open{display:flex}.backdrop{position:absolute;inset:0;background:#10180edb;backdrop-filter:blur(5px)}.poster{position:relative;z-index:1;width:min(440px,94vw);display:flex;flex-direction:column;align-items:center;animation:pop .25s ease}.poster img{display:block;max-height:80vh;max-width:100%;width:auto;object-fit:contain;border-radius:12px;box-shadow:0 20px 70px #0008}.poster p{color:#fff;text-align:center;font-size:11px;font-weight:800}.poster button{position:absolute;right:-12px;top:-12px;width:38px;height:38px;border:2px solid white;border-radius:50%;background:var(--red);color:white;font-size:25px;cursor:pointer;z-index:2}@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@media(max-width:1000px){.main-nav{gap:12px}.school-strip{padding-left:140px;padding-right:140px}.school-mascot{width:110px;height:110px}.hero{padding-left:6vw;padding-right:6vw}.section{padding-left:6vw;padding-right:6vw}}
+@media(max-width:760px){.announcement{justify-content:center;font-size:10px}.announcement a{display:none}.site-header{height:70px;padding:6px 16px}.brand img{width:49px;height:49px}.brand b{font-size:14px}.brand small{font-size:9px}.menu-toggle{display:block;margin-left:auto;border:0;background:var(--red);color:white;border-radius:8px;padding:8px 12px;font-size:20px}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 22px;box-shadow:0 12px 20px #0001;flex-direction:column;gap:17px}.main-nav.open{display:flex}.header-cta{display:none}.school-strip{min-height:138px;padding:18px 82px}.school-mascot{width:82px;height:95px}.school-mascot.left{left:0}.school-mascot.right{right:0}.school-copy strong{font-size:16px}.school-kicker{font-size:7px}.school-phones{gap:5px;font-size:7px}.school-phones a{padding:5px 6px}.hero{grid-template-columns:1fr;padding:48px 22px 60px;gap:32px}.hero h1{font-size:50px}.lead{font-size:14px}.hero-visual{max-width:520px;margin:auto}.hero-visual>img{height:300px}.stamp{left:-8px;width:82px;height:82px;font-size:18px}.stamp b{font-size:15px}.photo-caption{right:-3px;bottom:12px;font-size:10px}.trust{grid-template-columns:repeat(2,1fr);padding:17px 12px;margin:0 12px;gap:14px}.trust>div{border:0;font-size:20px}.trust b{font-size:11px}.trust small{font-size:9px}.section{padding:65px 22px}.about{grid-template-columns:1fr;gap:30px}.about>img{height:285px}.about h2,.section-heading h2{font-size:36px}.section-heading{display:block}.section-heading>p{margin-top:12px}.product-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:175px;gap:10px}.product-grid article.large{grid-column:span 2;grid-row:span 1}.product-grid b{font-size:16px;left:12px;bottom:12px}.contact-band{margin:0 14px;padding:23px 18px;flex-wrap:wrap}.contact-band h2{font-size:22px}.contact-band .white{margin-left:auto}.branch-grid{grid-template-columns:1fr}.branch-grid article{min-height:195px}.footer-main{padding:38px 22px;grid-template-columns:1fr 1fr;gap:25px}.footer-brand,.footer-main>div:last-child{grid-column:span 2}.footer-bottom{padding:15px 22px;flex-direction:column;gap:7px}.wa-float{right:10px;bottom:10px;padding:7px 12px 7px 8px}.wa-float>b{width:32px;height:32px}}
+@media(max-width:390px){.school-strip{padding-left:70px;padding-right:70px}.school-mascot{width:68px}.school-copy strong{font-size:14px}.hero h1{font-size:43px}.actions .btn{width:100%;justify-content:center}.product-grid{grid-auto-rows:155px}.footer-main{grid-template-columns:1fr}.footer-brand,.footer-main>div:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* ===== Compact integrated SMK PINTAR campaign header/footer ===== */
+.school-strip{
+  min-height:112px;
+  height:auto;
+  padding:12px clamp(112px,14vw,190px) 13px;
+  background:
+    radial-gradient(ellipse at 50% 0%,#8d0c19 0%,transparent 66%),
+    linear-gradient(105deg,#28070d 0%,#790d1c 19%,#c8172a 50%,#790d1c 81%,#21060b 100%);
+  border-top:2px solid #170509;
+  border-bottom:4px solid #171014;
+  box-shadow:inset 0 1px 0 #ffffff40,0 5px 16px #16050b35;
+  isolation:isolate;
+}
+.school-copy{gap:3px;max-width:100%;text-shadow:0 2px 3px #180307aa}
+.school-kicker{font-size:9px;letter-spacing:.19em;color:#ffe6b5}
+.school-copy strong{
+  font:900 clamp(17px,2vw,25px)/1.16 'Playfair Display',serif;
+  letter-spacing:-.02em;
+  background:linear-gradient(180deg,#fff 0%,#fff5e9 36%,#f4b9bd 58%,#fff 78%,#d9a0a4 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.55px #4b0710;
+  filter:drop-shadow(0 2px 0 #160308) drop-shadow(0 0 5px #0009);
+}
+.school-copy strong em{
+  font-style:normal;
+  background:linear-gradient(180deg,#fff 0%,#ffe4e5 38%,#d77a83 62%,#fff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.7px #31050b;
+}
+.school-copy>span:not(.school-kicker){font-size:11px;color:#fff;font-weight:1000;text-shadow:0 2px 3px #21050a}
+.school-phones{gap:7px;margin-top:5px;font-size:10px}
+.school-phones a{
+  background:linear-gradient(180deg,#fff 0%,#fff4f4 100%);
+  color:#690b18;border:1px solid #f3c8cb;
+  border-radius:99px;padding:7px 11px;
+  font-size:10px;font-weight:1000;
+  box-shadow:0 2px 6px #23050a55;
+  white-space:nowrap;
+}
+.school-phones a:hover{background:#ffe4e5;transform:translateY(-1px)}
+.school-mascot{
+  position:absolute;z-index:1;
+  width:clamp(82px,8vw,108px);height:108px;
+  object-fit:contain;bottom:0;
+  filter:drop-shadow(0 3px 5px #160308aa);
+}
+.school-mascot.left{left:clamp(8px,3vw,44px)}
+.school-mascot.right{right:clamp(8px,3vw,44px);transform:scaleX(-1)}
+.footer-school{margin-top:18px}
+@media(max-width:760px){
+  .school-strip{min-height:100px;padding:10px 76px 11px}
+  .school-copy{gap:3px}
+  .school-kicker{font-size:7px;letter-spacing:.12em}
+  .school-copy strong{font-size:clamp(13px,3.6vw,18px);line-height:1.15}
+  .school-copy>span:not(.school-kicker){font-size:10px}
+  .school-phones{gap:4px;margin-top:3px}
+  .school-phones a{font-size:8px;padding:5px 7px}
+  .school-mascot{width:72px;height:91px}
+  .school-mascot.left{left:1px}
+  .school-mascot.right{right:1px}
+}
+@media(max-width:420px){
+  .school-strip{padding-left:61px;padding-right:61px;min-height:102px}
+  .school-mascot{width:59px;height:82px}
+  .school-copy strong{font-size:13px}
+  .school-phones{gap:3px}
+  .school-phones a{font-size:7px;padding:4px 5px}
+}
+
+
+/* ===== Final brand-aligned school banner: fresh green, cream and maroon ===== */
+.school-strip{
+  min-height:108px;
+  padding:10px clamp(105px,13vw,170px) 11px;
+  color:#fff;
+  background:
+    radial-gradient(ellipse at 50% 0%,#477d35 0%,transparent 64%),
+    linear-gradient(105deg,#173f1d 0%,#245f2a 24%,#347b32 50%,#245f2a 76%,#173f1d 100%);
+  border-top:3px solid #7b1721;
+  border-bottom:4px solid #e7d7a4;
+  box-shadow:inset 0 1px 0 #ffffff55,0 6px 18px #183b1c26;
+  isolation:isolate;
+}
+.school-strip:before{
+  content:"";
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,#fff0 0%,#ffffff0d 50%,#fff0 100%);
+  pointer-events:none;z-index:0;
+}
+.school-copy{gap:3px;max-width:100%;z-index:3;text-shadow:0 2px 4px #102d16a8}
+.school-kicker{font-size:8px;letter-spacing:.2em;color:#f8e8b9}
+.school-copy strong{
+  font:900 clamp(17px,2vw,25px)/1.16 'Playfair Display',serif;
+  letter-spacing:-.02em;
+  background:linear-gradient(180deg,#fff 0%,#fff9eb 42%,#e9d9bd 72%,#fff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.65px #3b1015;
+  filter:drop-shadow(0 2px 0 #142c15) drop-shadow(0 0 5px #102a1480);
+}
+.school-copy strong em{
+  font-style:normal;
+  background:linear-gradient(180deg,#fff 0%,#fff2f1 28%,#d9a0a5 57%,#fff 86%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.8px #5c111b;
+}
+.school-copy>span:not(.school-kicker){
+  color:#fff;font-size:11px;font-weight:1000;text-shadow:0 2px 4px #142c15;
+}
+.school-phones{gap:7px;margin-top:5px;font-size:10px}
+.school-phones a{
+  color:#24552a;
+  background:linear-gradient(180deg,#fff 0%,#f4f2e7 100%);
+  border:1px solid #e3d7b5;border-radius:99px;
+  padding:6px 10px;font-size:9px;font-weight:1000;
+  box-shadow:0 2px 7px #102a1450;white-space:nowrap;
+}
+.school-phones a:hover{background:#fff2d1;transform:translateY(-1px)}
+.school-mascot{
+  position:absolute;z-index:2;
+  width:clamp(78px,8vw,104px);height:104px;
+  object-fit:contain;object-position:center bottom;
+  bottom:0;filter:drop-shadow(0 3px 5px #102a1470);
+}
+.school-mascot.left{left:clamp(8px,3vw,42px)}
+.school-mascot.right{right:clamp(8px,3vw,42px);transform:none}
+.footer-school{margin-top:18px}
+@media(max-width:760px){
+  .school-strip{min-height:98px;padding:9px 72px 10px}
+  .school-kicker{font-size:7px;letter-spacing:.11em}
+  .school-copy strong{font-size:clamp(13px,3.5vw,18px);line-height:1.15}
+  .school-copy>span:not(.school-kicker){font-size:9px}
+  .school-phones{gap:4px;margin-top:3px}
+  .school-phones a{font-size:7px;padding:5px 6px}
+  .school-mascot{width:68px;height:88px}
+  .school-mascot.left{left:0}
+  .school-mascot.right{right:0}
+}
+@media(max-width:420px){
+  .school-strip{padding-left:57px;padding-right:57px;min-height:100px}
+  .school-mascot{width:56px;height:79px}
+  .school-copy strong{font-size:12px}
+  .school-phones{gap:3px}
+  .school-phones a{font-size:6.5px;padding:4px 5px}
+}
+
+
+/* ===== Final requested typography: Arial Black, white-to-black gradient ===== */
+.school-copy strong{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-weight:900;
+  font-size:clamp(16px,1.9vw,24px);
+  line-height:1.18;
+  letter-spacing:-.035em;
+  background:linear-gradient(180deg,#ffffff 0%,#f7f7f7 30%,#bdbdbd 60%,#252525 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  -webkit-text-stroke:.45px #ffffff;
+  filter:drop-shadow(0 2px 0 #102b14) drop-shadow(0 3px 5px #061008a8);
+}
+.school-copy strong em{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-style:normal;
+  font-weight:900;
+  background:linear-gradient(180deg,#ffffff 0%,#eeeeee 34%,#a8a8a8 62%,#101010 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  -webkit-text-stroke:.55px #ffffff;
+}
+.school-mascot.left,.school-mascot.right{
+  transform:none !important;
+  object-fit:contain;
+  object-position:center bottom;
+}
+@media(max-width:760px){
+  .school-copy strong{font-size:clamp(12px,3.3vw,17px)}
+}
+@media(max-width:420px){
+  .school-copy strong{font-size:11.5px}
+}
+
+
+/* ===== Final header/footer palette: maroon + white, transparent mascots ===== */
+.school-strip{
+  background:
+    radial-gradient(ellipse at 50% 50%,#fff9f1 0%,#f5e9e5 17%,#a91d2b 43%,transparent 72%),
+    linear-gradient(105deg,#4d0711 0%,#7f101e 20%,#b51c2c 50%,#7f101e 80%,#4d0711 100%);
+  border-top:3px solid #f8f3ec;
+  border-bottom:4px solid #f2e8df;
+  box-shadow:inset 0 1px 0 #ffffff88,0 6px 18px #3d071133;
+}
+.school-strip:before{
+  background:linear-gradient(90deg,#ffffff00 0%,#ffffff26 48%,#ffffff00 100%);
+}
+.school-copy strong{
+  background:linear-gradient(180deg,#ffffff 0%,#fffdf9 32%,#d8d1d1 62%,#292124 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  -webkit-text-stroke:.6px #fff;
+  filter:drop-shadow(0 2px 0 #3b0710) drop-shadow(0 3px 5px #2a050b99);
+}
+.school-copy strong em{
+  background:linear-gradient(180deg,#fff 0%,#fff8f5 30%,#c8bfc0 62%,#1d1719 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  -webkit-text-stroke:.7px #fff;
+}
+.school-kicker{color:#fff5e9}
+.school-copy>span:not(.school-kicker){color:#fff}
+.school-phones a{
+  color:#72101d;
+  background:linear-gradient(180deg,#fff 0%,#f8f3ee 100%);
+  border:1px solid #ead9d5;
+  box-shadow:0 2px 7px #30050c55;
+}
+.school-mascot{
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  mix-blend-mode:normal;
+}
+
+
+/* ===== Requested final palette: deep maroon + black; exact mascot assets ===== */
+.school-strip{
+  background:
+    radial-gradient(ellipse at 50% 48%,#a52a3a 0%,#74101f 42%,transparent 76%),
+    linear-gradient(105deg,#080609 0%,#26060d 13%,#650d1c 32%,#8e1729 50%,#650d1c 68%,#26060d 87%,#080609 100%) !important;
+  border-top:2px solid #4b0b16 !important;
+  border-bottom:3px solid #10090b !important;
+  box-shadow:inset 0 1px 0 #ffffff22,0 5px 16px #09030666 !important;
+}
+.school-strip:before{
+  background:linear-gradient(90deg,transparent 0%,#ffffff12 50%,transparent 100%) !important;
+}
+.school-mascot{
+  width:128px !important;
+  height:128px !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  filter:drop-shadow(0 4px 7px #00000088) !important;
+  mix-blend-mode:normal !important;
+}
+.school-mascot.left{left:3vw !important}
+.school-mascot.right{right:3vw !important}
+.school-copy strong{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-weight:900 !important;
+  background:linear-gradient(180deg,#ffffff 0%,#f5eeee 44%,#aaa0a3 72%,#171114 100%) !important;
+  -webkit-background-clip:text !important;background-clip:text !important;
+  color:transparent !important;-webkit-text-fill-color:transparent !important;
+  -webkit-text-stroke:.55px #fff !important;
+  filter:drop-shadow(0 2px 0 #090407) drop-shadow(0 3px 5px #0009) !important;
+}
+.school-copy strong em{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-style:normal !important;
+  background:linear-gradient(180deg,#fff 0%,#f2e9ec 44%,#a99da2 72%,#120d10 100%) !important;
+  -webkit-background-clip:text !important;background-clip:text !important;
+  color:transparent !important;-webkit-text-fill-color:transparent !important;
+  -webkit-text-stroke:.6px #fff !important;
+}
+.school-kicker{color:#fff0f2 !important}
+.school-copy>span:not(.school-kicker){color:#fff !important}
+.school-phones a{
+  background:linear-gradient(180deg,#fff 0%,#eee7e8 100%) !important;
+  color:#650d1c !important;
+  border:1px solid #d5c4c8 !important;
+  box-shadow:0 2px 7px #0007 !important;
+}
+
+
+/* ===== Latest request: pure white SMK PINTAR registration headline ===== */
+.school-copy strong,
+.school-copy strong em{
+  font-family:"Arial Black",Arial,Helvetica,sans-serif !important;
+  font-weight:900 !important;
+  font-style:normal !important;
+  color:#ffffff !important;
+  background:none !important;
+  background-image:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  -webkit-text-fill-color:#ffffff !important;
+  -webkit-text-stroke:0 !important;
+  text-shadow:0 2px 3px #26060d99 !important;
+  filter:none !important;
+}
+
+
+/* ===== Header/footer mascot visibility fix for Cloudflare Pages ===== */
+.school-strip{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  background:linear-gradient(105deg,#27050d 0%,#650d20 24%,#a3132d 50%,#650d20 76%,#21040a 100%) !important;
+}
+.school-mascot{
+  display:block !important;
+  position:absolute !important;
+  z-index:3 !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  width:clamp(76px,8vw,112px) !important;
+  height:clamp(88px,9vw,122px) !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  filter:drop-shadow(0 3px 5px rgba(0,0,0,.45)) !important;
+  mix-blend-mode:normal !important;
+  bottom:0 !important;
+}
+.school-mascot.left{left:clamp(8px,2.8vw,42px) !important;right:auto !important;transform:none !important}
+.school-mascot.right{right:clamp(8px,2.8vw,42px) !important;left:auto !important;transform:none !important}
+.school-copy{position:relative;z-index:4}
+@media(max-width:640px){
+ .school-mascot{width:54px !important;height:70px !important}
+ .school-mascot.left{left:3px !important}
+ .school-mascot.right{right:3px !important}
+ .school-copy{padding-left:58px !important;padding-right:58px !important}
+ .school-copy strong{font-size:clamp(13px,3.5vw,19px) !important}
+}
+
+
+/* ===== Final refinement: keep SMK mascots clear of header/footer text ===== */
+.school-strip,
+.school-strip.footer-school{
+  min-height:104px !important;
+  padding:10px clamp(92px,10vw,138px) 11px !important;
+}
+.school-copy{
+  width:100% !important;
+  max-width:1000px !important;
+  min-width:0 !important;
+  padding:0 8px !important;
+  gap:3px !important;
+}
+.school-copy strong{
+  display:block !important;
+  max-width:100% !important;
+  text-align:center !important;
+  font-size:clamp(15px,1.75vw,22px) !important;
+  line-height:1.16 !important;
+  overflow-wrap:normal !important;
+}
+.school-mascot{
+  width:clamp(58px,6vw,78px) !important;
+  height:clamp(70px,7vw,92px) !important;
+  bottom:0 !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+}
+.school-mascot.left{left:clamp(7px,1.8vw,25px) !important}
+.school-mascot.right{right:clamp(7px,1.8vw,25px) !important}
+
+@media(max-width:760px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:112px !important;
+    padding:9px 52px 10px !important;
+  }
+  .school-copy{padding:0 2px !important}
+  .school-copy strong{
+    font-size:clamp(12px,3.2vw,17px) !important;
+    line-height:1.16 !important;
+  }
+  .school-mascot{
+    width:44px !important;
+    height:59px !important;
+  }
+  .school-mascot.left{left:2px !important}
+  .school-mascot.right{right:2px !important}
+  .school-phones{gap:3px !important;justify-content:center !important}
+  .school-phones a{
+    font-size:7px !important;
+    padding:4px 5px !important;
+    white-space:nowrap !important;
+  }
+}
+@media(max-width:420px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:116px !important;
+    padding-left:43px !important;
+    padding-right:43px !important;
+  }
+  .school-mascot{
+    width:36px !important;
+    height:49px !important;
+  }
+  .school-copy strong{font-size:11px !important}
+  .school-kicker{font-size:6px !important}
+  .school-copy>span:not(.school-kicker){font-size:8px !important}
+  .school-phones a{font-size:6px !important;padding:3px 4px !important}
+}
+
+
+/* ===== Final color lock: maroon red + black for BOTH school banners ===== */
+.school-strip,
+.school-strip.footer-school{
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(173,24,48,.72) 0%, rgba(111,10,28,.45) 42%, transparent 76%),
+    linear-gradient(105deg,
+      #090609 0%,
+      #21070d 13%,
+      #4b0917 28%,
+      #850f28 50%,
+      #4b0917 72%,
+      #21070d 88%,
+      #090609 100%) !important;
+  border-top:2px solid #3a0711 !important;
+  border-bottom:3px solid #090609 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.12),
+    inset 0 -10px 24px rgba(0,0,0,.25),
+    0 6px 18px rgba(0,0,0,.28) !important;
+}
+.school-strip:before{
+  background:linear-gradient(90deg,
+    rgba(0,0,0,.30) 0%,
+    rgba(255,255,255,.07) 50%,
+    rgba(0,0,0,.30) 100%) !important;
+}

@@ -32,3 +32,7 @@ Header/footer tetap menggunakan tema merah maroon dan hitam, judul putih, serta 
 
 ## Revisi ukuran maskot header/footer
 Maskot kiri dan kanan diperkecil agar tidak menutupi judul maupun nomor admin. Ukuran responsif desktop, tablet, dan ponsel diterapkan pada kedua banner (header dan footer); konten tengah diberi ruang aman.
+
+
+## Revisi warna header dan footer
+Header dan footer SMK PINTAR kini menggunakan gradasi merah maroon ke hitam, dengan aksen cahaya maroon di bagian tengah. Ukuran dan posisi maskot tetap mengikuti revisi sebelumnya.
