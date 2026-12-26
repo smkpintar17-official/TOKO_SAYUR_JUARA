@@ -69,3 +69,10 @@ Project ini sudah disiapkan untuk dihubungkan ke GitHub dan Cloudflare Pages, te
 - Warna header dan footer diperbarui menjadi gradasi merah maroon dengan highlight putih.
 - Maskot kiri dan kanan menggunakan aset transparan; matte putih yang tersambung ke tepi gambar dihapus tanpa menghilangkan detail putih karakter.
 - Warna tombol nomor admin disesuaikan ke putih dengan teks maroon.
+
+
+## Final mascot mapping and maroon-black theme
+- Left header/footer mascot uses the exact supplied Image 3 (male shield mascot).
+- Right header/footer mascot uses the exact supplied Image 2 (female shield mascot).
+- Both promotional strips reference dedicated assets `maskot-smk-pintar-kiri.webp` and `maskot-smk-pintar-kanan.webp`.
+- Header/footer use a deep maroon-to-black gradient. Existing dimensions, copy, and admin phone links are retained.
