@@ -36,3 +36,7 @@ Maskot kiri dan kanan diperkecil agar tidak menutupi judul maupun nomor admin. U
 
 ## Revisi warna header dan footer
 Header dan footer SMK PINTAR kini menggunakan gradasi merah maroon ke hitam, dengan aksen cahaya maroon di bagian tengah. Ukuran dan posisi maskot tetap mengikuti revisi sebelumnya.
+
+
+## Perbaikan maskot header/footer (mobile)
+Maskot dikonversi ke PNG transparan dan memakai path relatif `./assets/images/` agar lebih kompatibel dengan Cloudflare Pages. Ukuran dan posisi responsif diperbaiki agar maskot tidak menabrak teks maupun nomor admin pada layar ponsel.

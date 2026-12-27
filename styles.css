@@ -436,3 +436,88 @@
     rgba(255,255,255,.07) 50%,
     rgba(0,0,0,.30) 100%) !important;
 }
+
+
+/* ===== Fix mascot image loading and prevent collision on mobile ===== */
+.school-strip,
+.school-strip.footer-school{
+  position:relative !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-height:108px !important;
+  padding:10px 112px 12px !important;
+  overflow:hidden !important;
+}
+.school-copy{
+  position:relative !important;
+  z-index:5 !important;
+  width:100% !important;
+  max-width:980px !important;
+  margin:0 auto !important;
+  text-align:center !important;
+}
+.school-mascot{
+  display:block !important;
+  position:absolute !important;
+  z-index:2 !important;
+  width:66px !important;
+  height:86px !important;
+  max-width:none !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  bottom:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  padding:0 !important;
+}
+.school-mascot.left{left:12px !important;right:auto !important}
+.school-mascot.right{right:12px !important;left:auto !important}
+
+@media(max-width:760px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:112px !important;
+    padding:9px 66px 10px !important;
+  }
+  .school-mascot{
+    width:46px !important;
+    height:66px !important;
+  }
+  .school-mascot.left{left:5px !important}
+  .school-mascot.right{right:5px !important}
+  .school-copy strong{
+    font-size:clamp(12px,3vw,17px) !important;
+    line-height:1.15 !important;
+  }
+  .school-phones{
+    display:flex !important;
+    justify-content:center !important;
+    flex-wrap:wrap !important;
+    gap:4px !important;
+  }
+  .school-phones a{
+    font-size:7px !important;
+    padding:4px 6px !important;
+    white-space:nowrap !important;
+  }
+}
+@media(max-width:420px){
+  .school-strip,
+  .school-strip.footer-school{
+    min-height:118px !important;
+    padding:8px 47px 9px !important;
+  }
+  .school-mascot{
+    width:34px !important;
+    height:52px !important;
+  }
+  .school-mascot.left{left:2px !important}
+  .school-mascot.right{right:2px !important}
+  .school-copy strong{font-size:11px !important}
+  .school-kicker{font-size:6px !important;letter-spacing:.08em !important}
+  .school-copy>span:not(.school-kicker){font-size:8px !important}
+  .school-phones{gap:3px !important}
+  .school-phones a{font-size:5.8px !important;padding:3px 4px !important}
+}
